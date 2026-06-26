@@ -1,0 +1,38 @@
+# dependencies
+node_modules/
+.pnpm-debug.log*
+
+# build output
+dist/
+build/
+
+# testing
+coverage/
+*.lcov
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment
+.env
+.<environment>
+
+# misc
+.cache/
+.npm-cache/
+
+# WorkBuddy
+.workbuddy/
